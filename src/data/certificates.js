@@ -10,6 +10,7 @@ import hciaOpenEuler from "../assets/certs/huawei/HCIA-openEuler V1.0 Course.png
 import hciaOpenGauss from "../assets/certs/huawei/HCIA-openGauss V2.0 Course.png";
 import hcipOpenGauss from "../assets/certs/huawei/HCIP-openGauss V1.0 Course.png";
 import openGaussDatabase from "../assets/certs/huawei/openGauss Database Technology and Applications.png";
+import hcipOpeneuler from "../assets/certs/huawei/HCIP-openEuler V1.0 Course.png";
 
 const certificates = [
   {
@@ -34,6 +35,11 @@ const certificates = [
         id: "hcip-opengauss",
         title: "HCIP-openGauss V1.0",
         file: hcipOpenGauss,
+      },
+      {
+        id: "hcip-openeuler",
+        title: "HCIP-openEuler V1.0",
+        file: hcipOpeneuler,
       },
       {
         id: "opengauss-database",
