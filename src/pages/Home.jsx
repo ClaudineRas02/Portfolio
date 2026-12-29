@@ -12,7 +12,7 @@ export default function Home() {
   return (
     <section
       id="home"
-      className="snap-start min-h-screen scroll-mt-24 bg-[#0d1117]"
+      className="snap-start min-h-screen scroll-mt-24 bg-page"
     >
       <Navbar />
 
@@ -22,14 +22,14 @@ export default function Home() {
           <Resume />
         </div>
 
-        <section className="bg-[#0d1117] flex justify-center gap-6 pb-10">
+        <section className="bg-page flex justify-center gap-6 pb-10">
           <Mybutton
             content={"On échange ? →"}
             onClick={() => setIsConnectOpen(true)}
           />
           <a
             href="cv/CV_Claudine.pdf"
-            className="inline-flex items-center gap-2 px-5 py-2 sm:px-6 sm:py-3 bg-[#e63946] hover:bg-[#e63946] rounded-lg transition"
+            className="text-white inline-flex items-center gap-2 px-5 py-2 sm:px-6 sm:py-3 bg-accent hover:bg-accent rounded-lg transition"
           >
             <span>Télécharger le CV</span>
             <Download size={18} />

@@ -3,7 +3,7 @@ import Interests from "../components/Interests";
   
 function  Skills(){
   return (
-    <section id="tools" className="snap-start min-h-screen scroll-mt-24 bg-[#0d1117]">
+    <section id="tools" className="snap-start min-h-screen scroll-mt-24 bg-page">
       <Interests/>
       <Tools/>
     </section>

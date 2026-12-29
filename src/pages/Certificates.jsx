@@ -24,12 +24,12 @@ export default function Certificates() {
     <>
       <section
         id="certifications"
-        className="snap-start min-h-screen scroll-mt-24 bg-[#0d1117] px-6 pb-12 pt-24 text-white"
+        className="snap-start min-h-screen scroll-mt-24 bg-page px-6 pb-12 pt-24 text-fg"
       >
         <div className="mx-auto max-w-6xl">
           <Reveal
             as="h2"
-            className="about-title-sour-gummy mb-10 text-center text-4xl text-[#e63946] md:text-5xl"
+            className="about-title-sour-gummy mb-10 text-center text-4xl text-accent md:text-5xl"
           >
             Certifications
           </Reveal>
@@ -49,7 +49,7 @@ export default function Certificates() {
                   {certificate.scoreImage ? (
                     <button
                       type="button"
-                      className="rounded-full border border-[#e63946] px-4 py-2 text-xs font-semibold uppercase tracking-wide text-[#e63946] transition hover:bg-[#e63946] hover:text-white"
+                      className="rounded-full border border-accent px-4 py-2 text-xs font-semibold uppercase tracking-wide text-accent transition hover:bg-accent hover:text-white"
                       onClick={() =>
                         setSelectedImage({
                           src: certificate.scoreImage,
@@ -64,7 +64,7 @@ export default function Certificates() {
                   {certificate.courses ? (
                     <button
                       type="button"
-                      className="rounded-full border border-[#e63946] px-4 py-2 text-xs font-semibold uppercase tracking-wide text-[#e63946] transition hover:bg-[#e63946] hover:text-white"
+                      className="rounded-full border border-accent px-4 py-2 text-xs font-semibold uppercase tracking-wide text-accent transition hover:bg-accent hover:text-white"
                       onClick={() => setSelectedCourses(certificate)}
                     >
                       Voir les certificats ({certificate.courses.length})
@@ -93,7 +93,7 @@ export default function Certificates() {
           <button
             type="button"
             aria-label="Fermer l'aperçu"
-            className="absolute right-5 top-5 rounded-full border border-gray-400 px-3 py-1 text-sm text-white hover:border-[#e63946] hover:text-[#e63946]"
+            className="absolute right-5 top-5 rounded-full border border-gray-400 px-3 py-1 text-sm text-white hover:border-accent hover:text-accent"
             onClick={() => setSelectedImage(null)}
           >
             Fermer

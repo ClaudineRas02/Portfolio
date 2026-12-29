@@ -4,12 +4,12 @@ import { interests } from "../data/skills";
 
 export default function Interests() {
   return (
-    <section className="bg-[#0d1117] py-20 px-6">
+    <section className="bg-page py-20 px-6">
       <div className="max-w-6xl mx-auto">
         
         <Reveal
           as="h2"
-          className="about-title-sour-gummy text-3xl md:text-4xl text-[#e63946] text-center mb-12"
+          className="about-title-sour-gummy text-3xl md:text-4xl text-accent text-center mb-12"
         >
           Centres d'intérêt & savoir-faire
         </Reveal>

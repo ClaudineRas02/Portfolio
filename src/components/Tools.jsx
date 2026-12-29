@@ -4,11 +4,11 @@ import { skillGroups as tools } from "../data/skills";
 
 export default function Tools() {
   return (
-    <section className="bg-[#0d1117] text-white pt-0 pb-20 px-6">
+    <section className="bg-page text-fg pt-0 pb-20 px-6">
       <div className="max-w-6xl mx-auto">
         <Reveal
           as="h2"
-          className="about-title-sour-gummy text-3xl md:text-4xl text-[#e63946] text-center mb-12"
+          className="about-title-sour-gummy text-3xl md:text-4xl text-accent text-center mb-12"
         >
           Outils & technologies
         </Reveal>
@@ -19,17 +19,17 @@ export default function Tools() {
               <Card
                 icon={<tool.icon />}
                 title={
-                  <span className="about-title-sour-gummy text-white">
+                  <span className="about-title-sour-gummy text-fg">
                     {tool.title}
                   </span>
                 }
                 description={tool.description}
-                descriptionClassName="text-gray-300"
+                descriptionClassName="text-fg-secondary"
               >
                 {tool.chips.map((chip) => (
                   <span
                     key={chip}
-                    className="text-xs text-gray-300 bg-[#1f2937] border border-gray-700 px-3 py-1 rounded-lg transition-colors duration-200 hover:border-[#e63946]/40 hover:text-white"
+                    className="text-xs text-fg-secondary bg-chip border border-line-strong px-3 py-1 rounded-lg transition-colors duration-200 hover:border-accent/40 hover:text-fg"
                   >
                     {chip}
                   </span>

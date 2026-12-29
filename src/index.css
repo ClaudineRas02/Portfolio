@@ -1,5 +1,54 @@
 @import "tailwindcss";
 
+/* couleurs sémantiques : thème sombre (par défaut) */
+@theme {
+  --color-page: #0d1117;
+  --color-card: #111827;
+  --color-panel: #131726;
+  --color-modal: #171729;
+  --color-tile: #171c2e;
+  --color-chip: #1f2937;
+  --color-linkedin: #0b1f36;
+  --color-line: #1e2939;
+  --color-line-strong: #364153;
+  --color-fg: #ffffff;
+  --color-fg-soft: #e5e7eb;
+  --color-fg-secondary: #d1d5dc;
+  --color-muted: #99a1af;
+  --color-faint: #6a7282;
+  --color-footer: #364153;
+  --color-highlight: #f8e7cc;
+  --color-accent: #e63946;
+}
+
+/* mêmes noms, valeurs du thème clair */
+[data-theme="light"] {
+  --color-page: #f8fafc;
+  --color-card: #ffffff;
+  --color-panel: #f1f5f9;
+  --color-modal: #ffffff;
+  --color-tile: #e9eef6;
+  --color-chip: #eef2f7;
+  --color-linkedin: #e8f1fd;
+  --color-line: #e2e8f0;
+  --color-line-strong: #cbd5e1;
+  --color-fg: #0f172a;
+  --color-fg-soft: #1e293b;
+  --color-fg-secondary: #334155;
+  --color-muted: #475569;
+  --color-faint: #64748b;
+  --color-footer: #64748b;
+  --color-highlight: #85531a;
+  --color-accent: #c81e2d;
+  color-scheme: light;
+}
+
+html {
+  color-scheme: dark;
+  background-color: var(--color-page);
+  color: var(--color-fg);
+}
+
 html, body, #root {
   height: 100%;
 }
@@ -45,5 +94,5 @@ html {
 
 ::selection {
   background-color: rgba(138, 128, 72, 0.55);
-  color: #f8e7cc;
+  color: var(--color-fg);
 }

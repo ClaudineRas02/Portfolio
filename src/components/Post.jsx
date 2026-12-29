@@ -7,7 +7,7 @@ export default function Post({
   children,
 }) {
   return (
-    <article className="h-full w-full max-w-3xl overflow-hidden rounded-[1.6rem] border border-gray-700 bg-[#0d1117] text-white shadow-[0_0_0_1px_rgba(230,57,70,0.2)] md:max-w-[320px] md:block">
+    <article className="h-full w-full max-w-3xl overflow-hidden rounded-[1.6rem] border border-line-strong bg-page text-fg shadow-[0_0_0_1px_rgba(230,57,70,0.2)] md:max-w-[320px] md:block">
       <div className="flex h-full flex-col md:block">
         <button
           type="button"
@@ -29,7 +29,7 @@ export default function Post({
             <h3 className="about-title-sour-gummy text-2xl leading-tight md:text-3xl">
               {title}
             </h3>
-            <p className="mt-2 text-sm leading-relaxed text-gray-400">
+            <p className="mt-2 text-sm leading-relaxed text-muted">
               {description}
             </p>
           </div>

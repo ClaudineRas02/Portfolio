@@ -9,7 +9,7 @@ export default function About() {
   return (
     <section
       id="about"
-      className="snap-start min-h-screen scroll-mt-24 bg-[#0d1117] text-white px-6 pt-24 md:pt-28 pb-6"
+      className="snap-start min-h-screen scroll-mt-24 bg-page text-fg px-6 pt-24 md:pt-28 pb-6"
     >
       <div className="max-w-6xl w-full mx-auto grid md:grid-cols-2 gap-6 md:gap-8 items-start">
         <Reveal className="flex flex-col items-center justify-end gap-3 py-2">
@@ -29,35 +29,35 @@ export default function About() {
         <div className="flex flex-col pt-2 md:pt-4">
           <Reveal
             as="h2"
-            className="about-title-sour-gummy mb-4 md:mb-5 text-4xl md:text-5xl text-[#e63946]"
+            className="about-title-sour-gummy mb-4 md:mb-5 text-4xl md:text-5xl text-accent"
           >
             À propos de moi
           </Reveal>
           <Reveal delay={120}>
             <Card
-              descriptionClassName="text-base md:text-lg leading-8 text-gray-300"
+              descriptionClassName="text-base md:text-lg leading-8 text-fg-secondary"
               icon={<UserRound />}
               title="Qui suis-je ?"
               description={
                 <>
                   Je suis étudiante en{" "}
-                  <span className="about-title-sour-gummy font-bold text-[#e63946]">
+                  <span className="about-title-sour-gummy font-bold text-accent">
                     troisième année
                   </span>{" "}
                   d&apos;informatique à l&apos;ENI Fianarantsoa, avec un vrai
                   intérêt pour l&apos;architecture système, le développement
                   backend et{" "}
-                  <span className="about-title-sour-gummy font-bold text-[#e63946]">
+                  <span className="about-title-sour-gummy font-bold text-accent">
                     l&apos;ingénierie d&apos;infrastructure
                   </span>
                   . J&apos;aime comprendre comment les applications tournent en
                   coulisses, depuis les{" "}
-                  <span className="about-title-sour-gummy font-bold text-[#e63946]">
+                  <span className="about-title-sour-gummy font-bold text-accent">
                     systèmes Linux
                   </span>
                   , le réseau et les bases de données jusqu&apos;à la logique
                   backend et{" "}
-                  <span className="about-title-sour-gummy font-bold text-[#e63946]">
+                  <span className="about-title-sour-gummy font-bold text-accent">
                     l&apos;automatisation
                   </span>
                   .
@@ -65,20 +65,20 @@ export default function About() {
                   <br />
                   Lors de ma première participation à la Huawei ICT Competition
                   au niveau national, je me suis classée dans le{" "}
-                  <span className="about-title-sour-gummy font-bold text-[#e63946]">
+                  <span className="about-title-sour-gummy font-bold text-accent">
                     Top 10 national
                   </span>{" "}
                   . Cette expérience a renforcé ma discipline, ma résilience et
                   ma capacité à rester performante sous pression.
                   <br />
                   En mai 2026, j&apos;ai obtenu la{" "}
-                  <span className="about-title-sour-gummy font-bold text-[#e63946]">
+                  <span className="about-title-sour-gummy font-bold text-accent">
                     2e place en algorithmique
                   </span>{" "}
                   lors d&apos;une compétition organisée par EMIT STEM HUB.
                   <br />
                   Et fin Juillet 2026 j&apos;ai obtenue la{" "}
-                  <span className="about-title-sour-gummy font-bold text-[#e63946]">
+                  <span className="about-title-sour-gummy font-bold text-accent">
                     2e place en algorithmique
                   </span>{" "}
                   lors d&apos;une compétition organisée par le DSA Club de l'ENI

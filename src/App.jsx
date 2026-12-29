@@ -13,7 +13,7 @@ function App() {
   return (
     <main className="h-screen overflow-y-auto snap-none md:snap-y md:snap-proximity">
       <Home />
-      <Suspense fallback={<div className="min-h-screen bg-[#0d1117]" />}>
+      <Suspense fallback={<div className="min-h-screen bg-page" />}>
         <About />
         <Skills />
         <Certificates />

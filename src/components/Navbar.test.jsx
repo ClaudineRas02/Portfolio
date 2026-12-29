@@ -18,7 +18,7 @@ describe("Navbar", () => {
     window.location.hash = "#home";
     render(<Navbar />);
     const homeLink = screen.getByText("Accueil").closest("a");
-    expect(homeLink).toHaveClass("text-[#e63946]");
+    expect(homeLink).toHaveClass("text-accent");
   });
 
   it("should update active link when hash changes", async () => {
@@ -28,7 +28,7 @@ describe("Navbar", () => {
 
     await waitFor(() => {
       const skillsLink = screen.getByText("Compétences").closest("a");
-      expect(skillsLink).toHaveClass("text-[#e63946]");
+      expect(skillsLink).toHaveClass("text-accent");
     });
   });
 
@@ -36,7 +36,7 @@ describe("Navbar", () => {
     window.location.hash = "";
     render(<Navbar />);
     const homeLink = screen.getByText("Accueil").closest("a");
-    expect(homeLink).toHaveClass("text-[#e63946]");
+    expect(homeLink).toHaveClass("text-accent");
   });
 
   it("should have correct href attributes", () => {

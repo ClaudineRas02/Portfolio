@@ -12,18 +12,18 @@ export default function CourseList({ certificate, onClose }) {
         role="dialog"
         aria-modal="true"
         aria-labelledby="course-list-title"
-        className="relative max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-[2rem] border border-[#f8e7cc] bg-[#171729] px-5 py-7 text-white shadow-2xl shadow-black/60 sm:px-8"
+        className="relative max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-[2rem] border border-highlight bg-modal px-5 py-7 text-fg shadow-2xl shadow-black/60 sm:px-8"
         onClick={(event) => event.stopPropagation()}
       >
-        <div className="flex items-start justify-between gap-4 border-b border-[#f8e7cc] pb-4">
+        <div className="flex items-start justify-between gap-4 border-b border-highlight pb-4">
           <div>
             <h3
               id="course-list-title"
-              className="about-title-sour-gummy text-3xl text-[#f8e7cc]"
+              className="about-title-sour-gummy text-3xl text-highlight"
             >
               {certificate.title}
             </h3>
-            <p className="mt-1 text-sm text-gray-400">
+            <p className="mt-1 text-sm text-muted">
               {certificate.courses.length} certificats obtenus
             </p>
           </div>
@@ -31,7 +31,7 @@ export default function CourseList({ certificate, onClose }) {
           <button
             type="button"
             aria-label="Fermer la liste des certificats"
-            className="text-[#f8e7cc] transition hover:text-[#e63946]"
+            className="text-highlight transition hover:text-accent"
             onClick={onClose}
           >
             <X size={28} />
@@ -45,15 +45,15 @@ export default function CourseList({ certificate, onClose }) {
                 href={course.file}
                 target="_blank"
                 rel="noreferrer"
-                className="group flex items-center gap-3 rounded-2xl border border-gray-700 bg-[#131726] px-4 py-3 transition hover:border-[#e63946]"
+                className="group flex items-center gap-3 rounded-2xl border border-line-strong bg-panel px-4 py-3 transition hover:border-accent"
               >
-                <FileBadge size={20} className="shrink-0 text-[#e63946]" />
-                <span className="flex-1 text-sm text-gray-100">
+                <FileBadge size={20} className="shrink-0 text-accent" />
+                <span className="flex-1 text-sm text-fg-soft">
                   {course.title}
                 </span>
                 <ExternalLink
                   size={16}
-                  className="shrink-0 text-gray-500 transition group-hover:text-[#e63946]"
+                  className="shrink-0 text-faint transition group-hover:text-accent"
                 />
               </a>
             </li>
