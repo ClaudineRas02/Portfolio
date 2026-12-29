@@ -1,32 +1,21 @@
 export default function Icons({ icons = [] }) {
   return (
-    <div className="flex items-center justify-center gap-5">
-      {icons.map((icon, index) => {
-        const key = `${icon.alt || "icon"}-${index}`;
-        const isMail = icon.href?.startsWith("mailto:");
-
-        if (icon.href) {
-          return (
-            <a
-              key={key}
-              href={icon.href}
-              target={isMail ? undefined : "_blank"}
-              rel={isMail ? undefined : "noreferrer"}
-              className="w-14 h-14 rounded-lg border border-line-strong bg-card hover:border-accent transition flex items-center justify-center"
-              aria-label={icon.alt}
-            >
-              <img src={icon.src} alt={icon.alt} className="w-7 h-7 object-contain" />
-            </a>
-          );
-        }
+    <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-4">
+      {icons.map(({ id, label, href, icon: Icon }) => {
+        const isMail = href.startsWith("mailto:");
 
         return (
-          <div
-            key={key}
-            className="w-14 h-14 rounded-lg border border-line-strong bg-card flex items-center justify-center"
+          <a
+            key={id}
+            href={href}
+            target={isMail ? undefined : "_blank"}
+            rel={isMail ? undefined : "noreferrer"}
+            aria-label={label}
+            title={label}
+            className="flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-lg border border-line-strong bg-card text-fg transition hover:border-accent hover:text-accent"
           >
-            <img src={icon.src} alt={icon.alt} className="w-10 h-7 object-contain" />
-          </div>
+            <Icon size={26} aria-hidden="true" />
+          </a>
         );
       })}
     </div>

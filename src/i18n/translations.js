@@ -32,7 +32,6 @@ const fr = {
   connect: {
     close: "Fermer",
     available: "Ouverte aux opportunités",
-    relations: "126 relations",
   },
   about: {
     title: "À propos de moi",
@@ -115,7 +114,6 @@ const en = {
   connect: {
     close: "Close",
     available: "Open to opportunities",
-    relations: "126 connections",
   },
   about: {
     title: "About me",

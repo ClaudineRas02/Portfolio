@@ -1,3 +1,5 @@
+import { ArrowUpRight } from "lucide-react";
+
 export default function Contact({
   icon,
   label,
@@ -21,7 +23,9 @@ export default function Contact({
           <p className="text-xs text-muted">{sublabel}</p>
         </div>
       </div>
-      <span className="text-faint transition group-hover:text-accent">↗</span>
+      <span className="text-faint transition group-hover:text-accent">
+        <ArrowUpRight size={16} aria-hidden="true" />
+      </span>
     </a>
   );
 }

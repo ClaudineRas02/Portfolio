@@ -5,7 +5,7 @@ import Icons from "../components/Icons";
 import RichText from "../components/RichText";
 import Reveal from "../components/Reveal";
 import mePic from "../assets/mePic.png";
-import { socialIcons } from "../data/socials";
+import { socials } from "../data/socials";
 
 export default function About() {
   const { t } = useLanguage();
@@ -26,7 +26,7 @@ export default function About() {
             />
           </div>
 
-          <Icons icons={socialIcons} />
+          <Icons icons={socials} />
         </Reveal>
 
         <div className="flex flex-col pt-2 md:pt-4">

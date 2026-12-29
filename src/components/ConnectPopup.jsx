@@ -1,17 +1,10 @@
-import {
-  FaFacebook,
-  FaGithub,
-  FaLinkedin,
-  FaPhone,
-  FaGitlab,
-} from "react-icons/fa6";
-import { IoIosMail } from "react-icons/io";
 import { useLanguage } from "../i18n/languageContext";
+import { socials } from "../data/socials";
 import Contact from "./Contact";
 import Logo from "./Logo";
 
 export default function ConnectPopup({ onClose }) {
-  const { t } = useLanguage();
+  const { t, tr } = useLanguage();
   return (
     <section className="w-full max-w-xl rounded-[28px] border border-fg/10 bg-linear-to-br from-modal via-panel to-panel p-6 text-fg shadow-[0_30px_60px_rgba(0,0,0,0.45)]">
       <header className="flex items-start justify-between gap-4">
@@ -37,42 +30,16 @@ export default function ConnectPopup({ onClose }) {
       </div>
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
-        <Contact
-          icon={<FaFacebook size={18} />}
-          label="Facebook"
-          sublabel="Claudine R."
-          href="https://www.facebook.com/claudine.rasamimanana"
-        />
-        <Contact
-          icon={<FaLinkedin size={18} />}
-          label="LinkedIn"
-          sublabel={t.connect.relations}
-          href="https://www.linkedin.com/in/claudinerasamimanana/"
-          className="border-[#1f6feb]/40 bg-linkedin hover:border-[#1f6feb]"
-        />
-        <Contact
-          icon={<FaGithub size={18} />}
-          label="GitHub"
-          sublabel="claudine-r"
-          href="https://github.com/ClaudineRas02"
-        />
-        <Contact
-          icon={<FaGitlab size={18} />}
-          label="GitLab"
-          sublabel="claudine-r"
-          href="https://gitlab.com/hanitraclaudine"
-        />
-        <Contact
-          icon={<FaPhone size={18} />}
-          label="WhatsApp"
-          sublabel="+261 32 85 227 26"
-        />
-        <Contact
-          icon={<IoIosMail size={18} />}
-          label="Mail"
-          sublabel="hanitraclaudine"
-          href="mailto:hanitraclaudine@gmail.com"
-        />
+        {socials.map(({ id, icon: Icon, label, sublabel, href, cardClassName }) => (
+          <Contact
+            key={id}
+            icon={<Icon size={18} />}
+            label={label}
+            sublabel={tr(sublabel)}
+            href={href}
+            className={cardClassName}
+          />
+        ))}
       </div>
     </section>
   );
