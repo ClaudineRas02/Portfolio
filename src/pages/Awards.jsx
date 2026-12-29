@@ -1,9 +1,11 @@
+import { useLanguage } from "../i18n/languageContext";
 import { ArrowDown } from "lucide-react";
 import Card from "../components/Card";
 import Reveal from "../components/Reveal";
 import { awards } from "../data/awards";
 
 export default function Awards() {
+  const { t, tr } = useLanguage();
   return (
     <section
       id="awards"
@@ -14,7 +16,7 @@ export default function Awards() {
           as="h2"
           className="about-title-sour-gummy text-center text-5xl text-accent md:text-6xl"
         >
-          Distinctions
+          {t.awards.title}
         </Reveal>
 
         <div className="relative mx-auto mt-14 w-full max-w-5xl">
@@ -43,8 +45,8 @@ export default function Awards() {
 
                 <Card
                   icon={<Icon size={22} />}
-                  title={award.title}
-                  description={award.description}
+                  title={tr(award.title)}
+                  description={tr(award.description)}
                   className="w-full max-w-1450 border-line-strong bg-panel"
                   descriptionClassName="text-fg-soft"
                 />

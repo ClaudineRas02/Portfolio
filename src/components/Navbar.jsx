@@ -1,15 +1,17 @@
 import { useEffect, useState } from "react";
+import { useLanguage } from "../i18n/languageContext";
+import LanguageSwitcher from "./LanguageSwitcher";
 import Logo from "./Logo";
 import ThemeSwitcher from "./ThemeSwitcher";
 
 const NAV_LINKS = [
-  { id: "home", label: "Accueil" },
-  { id: "about", label: "À propos", className: "hidden md:flex" },
-  { id: "tools", label: "Compétences" },
-  { id: "certifications", label: "Certifications" },
-  { id: "projects", label: "Projets" },
-  { id: "awards", label: "Distinctions" },
-  { id: "experience", label: "Expériences" },
+  { id: "home" },
+  { id: "about", className: "hidden md:flex" },
+  { id: "tools" },
+  { id: "certifications" },
+  { id: "projects" },
+  { id: "awards" },
+  { id: "experience" },
 ];
 
 const Navbar = () => {
@@ -24,6 +26,8 @@ const Navbar = () => {
     window.addEventListener("hashchange", updateHash);
     return () => window.removeEventListener("hashchange", updateHash);
   }, []);
+
+  const { t } = useLanguage();
 
   const linkClass = (hash) =>
     `cursor-pointer whitespace-nowrap hover:text-accent ${
@@ -41,17 +45,18 @@ const Navbar = () => {
 
         {/* Nav Links */}
         <ul className="order-last xl:order-none flex w-full xl:w-auto flex-wrap justify-center gap-x-5 lg:gap-x-7 gap-y-2 text-sm font-medium">
-          {NAV_LINKS.map(({ id, label, className }) => (
+          {NAV_LINKS.map(({ id, className }) => (
             <li key={id} className={className}>
               <a href={`#${id}`} className={linkClass(`#${id}`)}>
-                {label}
+                {t.nav[id]}
               </a>
             </li>
           ))}
         </ul>
 
-        {/* Préférences */}
+        {/* Préférences : langue et thème */}
         <div className="flex items-center gap-4">
+          <LanguageSwitcher />
           <ThemeSwitcher />
         </div>
       </div>

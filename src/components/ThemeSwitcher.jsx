@@ -1,8 +1,10 @@
 import { Moon, Sun } from "lucide-react";
+import { useLanguage } from "../i18n/languageContext";
 import { useTheme } from "../theme/themeContext";
 
 export default function ThemeSwitcher() {
   const { theme, toggleTheme } = useTheme();
+  const { t } = useLanguage();
   const isDark = theme === "dark";
 
   return (
@@ -12,7 +14,7 @@ export default function ThemeSwitcher() {
         type="button"
         role="switch"
         aria-checked={isDark}
-        aria-label="Mode sombre"
+        aria-label={t.darkMode}
         onClick={toggleTheme}
         className={`relative h-6 w-11 cursor-pointer rounded-full transition-colors ${
           isDark ? "bg-accent" : "bg-line-strong"

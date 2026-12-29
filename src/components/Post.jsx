@@ -1,3 +1,4 @@
+import { useLanguage } from "../i18n/languageContext";
 export default function Post({
   image,
   alt,
@@ -6,12 +7,13 @@ export default function Post({
   onImageClick,
   children,
 }) {
+  const { t } = useLanguage();
   return (
     <article className="h-full w-full max-w-3xl overflow-hidden rounded-[1.6rem] border border-line-strong bg-page text-fg shadow-[0_0_0_1px_rgba(230,57,70,0.2)] md:max-w-[320px] md:block">
       <div className="flex h-full flex-col md:block">
         <button
           type="button"
-          aria-label={`Ouvrir ${alt} en grand`}
+          aria-label={t.certificates.openImage(alt)}
           onClick={onImageClick}
           className="group block w-full cursor-zoom-in md:block"
         >

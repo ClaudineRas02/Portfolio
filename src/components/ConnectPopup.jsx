@@ -6,10 +6,12 @@ import {
   FaGitlab,
 } from "react-icons/fa6";
 import { IoIosMail } from "react-icons/io";
+import { useLanguage } from "../i18n/languageContext";
 import Contact from "./Contact";
 import Logo from "./Logo";
 
 export default function ConnectPopup({ onClose }) {
+  const { t } = useLanguage();
   return (
     <section className="w-full max-w-xl rounded-[28px] border border-fg/10 bg-linear-to-br from-modal via-panel to-panel p-6 text-fg shadow-[0_30px_60px_rgba(0,0,0,0.45)]">
       <header className="flex items-start justify-between gap-4">
@@ -21,7 +23,7 @@ export default function ConnectPopup({ onClose }) {
         </div>
         <button
           type="button"
-          aria-label="Fermer"
+          aria-label={t.connect.close}
           onClick={onClose}
           className="flex h-9 w-9 items-center justify-center rounded-lg border border-fg/10 text-fg-secondary transition hover:border-accent/40 hover:text-accent"
         >
@@ -31,7 +33,7 @@ export default function ConnectPopup({ onClose }) {
 
       <div className="mt-5 flex items-center gap-2 text-[11px] uppercase tracking-[0.28em] text-faint">
         <span className="h-2 w-2 rounded-full bg-accent" />
-        Ouverte aux opportunités
+        {t.connect.available}
       </div>
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
@@ -44,7 +46,7 @@ export default function ConnectPopup({ onClose }) {
         <Contact
           icon={<FaLinkedin size={18} />}
           label="LinkedIn"
-          sublabel="126 relations"
+          sublabel={t.connect.relations}
           href="https://www.linkedin.com/in/claudinerasamimanana/"
           className="border-[#1f6feb]/40 bg-linkedin hover:border-[#1f6feb]"
         />

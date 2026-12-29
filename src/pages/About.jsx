@@ -1,11 +1,14 @@
+import { useLanguage } from "../i18n/languageContext";
 import { UserRound } from "lucide-react";
 import Card from "../components/Card";
 import Icons from "../components/Icons";
+import RichText from "../components/RichText";
 import Reveal from "../components/Reveal";
 import mePic from "../assets/mePic.png";
 import { socialIcons } from "../data/socials";
 
 export default function About() {
+  const { t } = useLanguage();
   return (
     <section
       id="about"
@@ -16,7 +19,7 @@ export default function About() {
           <div className="flex w-full max-w-sm items-end justify-center overflow-visible bg-transparent sm:max-w-md md:max-w-lg">
             <img
               src={mePic}
-              alt="Portrait de Claudine"
+              alt={t.about.portraitAlt}
               loading="lazy"
               decoding="async"
               className="h-auto w-auto max-w-full max-h-[36rem] object-contain sm:max-h-[42rem] md:max-h-[47rem] lg:max-h-[50rem]"
@@ -31,65 +34,14 @@ export default function About() {
             as="h2"
             className="about-title-sour-gummy mb-4 md:mb-5 text-4xl md:text-5xl text-accent"
           >
-            À propos de moi
+            {t.about.title}
           </Reveal>
           <Reveal delay={120}>
             <Card
-              descriptionClassName="text-base md:text-lg leading-8 text-fg-secondary"
+              descriptionClassName="whitespace-pre-line text-base md:text-lg leading-8 text-fg-secondary"
               icon={<UserRound />}
-              title="Qui suis-je ?"
-              description={
-                <>
-                  Je suis étudiante en{" "}
-                  <span className="about-title-sour-gummy font-bold text-accent">
-                    troisième année
-                  </span>{" "}
-                  d&apos;informatique à l&apos;ENI Fianarantsoa, avec un vrai
-                  intérêt pour l&apos;architecture système, le développement
-                  backend et{" "}
-                  <span className="about-title-sour-gummy font-bold text-accent">
-                    l&apos;ingénierie d&apos;infrastructure
-                  </span>
-                  . J&apos;aime comprendre comment les applications tournent en
-                  coulisses, depuis les{" "}
-                  <span className="about-title-sour-gummy font-bold text-accent">
-                    systèmes Linux
-                  </span>
-                  , le réseau et les bases de données jusqu&apos;à la logique
-                  backend et{" "}
-                  <span className="about-title-sour-gummy font-bold text-accent">
-                    l&apos;automatisation
-                  </span>
-                  .
-                  <br />
-                  <br />
-                  Lors de ma première participation à la Huawei ICT Competition
-                  au niveau national, je me suis classée dans le{" "}
-                  <span className="about-title-sour-gummy font-bold text-accent">
-                    Top 10 national
-                  </span>{" "}
-                  . Cette expérience a renforcé ma discipline, ma résilience et
-                  ma capacité à rester performante sous pression.
-                  <br />
-                  En mai 2026, j&apos;ai obtenu la{" "}
-                  <span className="about-title-sour-gummy font-bold text-accent">
-                    2e place en algorithmique
-                  </span>{" "}
-                  lors d&apos;une compétition organisée par EMIT STEM HUB.
-                  <br />
-                  Et fin Juillet 2026 j&apos;ai obtenue la{" "}
-                  <span className="about-title-sour-gummy font-bold text-accent">
-                    2e place en algorithmique
-                  </span>{" "}
-                  lors d&apos;une compétition organisée par le DSA Club de l'ENI
-                  Fianarantsoa, une belle confirmation de ma capacité à résoudre
-                  des problèmes complexes avec un temps limité.
-                  <br />
-                  <br />
-                  Aujourd&apos;hui, je continue à renforcer mes compétences
-                  pratiques en Linux, backend et DevOps. <br />
-                </>
-              }
+              title={t.about.cardTitle}
+              description={<RichText text={t.about.bio} />}
             />
           </Reveal>
         </div>

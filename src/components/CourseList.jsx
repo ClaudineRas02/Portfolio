@@ -1,7 +1,9 @@
+import { useLanguage } from "../i18n/languageContext";
 import { ExternalLink, FileBadge, X } from "lucide-react";
 
 // fenêtre listant les certificats d'un parcours, chacun ouvert dans un nouvel onglet
 export default function CourseList({ certificate, onClose }) {
+  const { t, tr } = useLanguage();
   return (
     <div
       className="fixed inset-0 z-100 flex items-center justify-center bg-black/80 px-4 py-6 backdrop-blur-sm"
@@ -21,16 +23,16 @@ export default function CourseList({ certificate, onClose }) {
               id="course-list-title"
               className="about-title-sour-gummy text-3xl text-highlight"
             >
-              {certificate.title}
+              {tr(certificate.title)}
             </h3>
             <p className="mt-1 text-sm text-muted">
-              {certificate.courses.length} certificats obtenus
+              {t.certificates.obtained(certificate.courses.length)}
             </p>
           </div>
 
           <button
             type="button"
-            aria-label="Fermer la liste des certificats"
+            aria-label={t.certificates.closeList}
             className="text-highlight transition hover:text-accent"
             onClick={onClose}
           >
