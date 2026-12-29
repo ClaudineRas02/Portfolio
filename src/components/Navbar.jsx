@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import Logo from "./Logo";
 import ThemeSwitcher from "./ThemeSwitcher";
 
 const NAV_LINKS = [
@@ -34,9 +35,7 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto flex flex-wrap justify-center xl:justify-between items-center gap-x-6 gap-y-3 px-4 md:px-6 py-3 md:py-5">
         {/* Logo + Name */}
         <div className="hidden xl:flex items-center gap-3">
-          <div className="bg-accent w-10 h-10 flex items-center justify-center rounded-lg font-bold text-white">
-            R
-          </div>
+          <Logo />
           <span className="text-xl font-semibold">Claudine</span>
         </div>
 

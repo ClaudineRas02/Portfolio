@@ -7,15 +7,14 @@ import {
 } from "react-icons/fa6";
 import { IoIosMail } from "react-icons/io";
 import Contact from "./Contact";
+import Logo from "./Logo";
 
 export default function ConnectPopup({ onClose }) {
   return (
     <section className="w-full max-w-xl rounded-[28px] border border-fg/10 bg-linear-to-br from-modal via-panel to-panel p-6 text-fg shadow-[0_30px_60px_rgba(0,0,0,0.45)]">
       <header className="flex items-start justify-between gap-4">
         <div className="flex items-center gap-4">
-          <div className="flex h-14 w-14 items-center justify-center rounded-full border border-accent text-lg font-semibold text-accent">
-            R
-          </div>
+          <Logo className="h-14 w-14" />
           <div>
             <h3 className="text-lg font-semibold">Claudine Rasamimanana</h3>
           </div>

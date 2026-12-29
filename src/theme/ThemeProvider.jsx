@@ -5,6 +5,7 @@ import {
   THEMES,
   THEME_STORAGE_KEY,
   ThemeContext,
+  logoPath,
 } from "./themeContext";
 
 export default function ThemeProvider({ children }) {
@@ -14,6 +15,9 @@ export default function ThemeProvider({ children }) {
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
+    document
+      .querySelector('link[rel="icon"]')
+      ?.setAttribute("href", logoPath(theme));
     savePreference(THEME_STORAGE_KEY, theme);
   }, [theme]);
 
