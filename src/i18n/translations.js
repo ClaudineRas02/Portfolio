@@ -19,6 +19,7 @@ const fr = {
   },
   home: {
     connect: "On échange ? →", downloadCv: "Télécharger le CV",
+    cvFile: "cv/CV_Claudine.pdf",
   },
   resume: {
     curiosityTitle: "Curiosité",
@@ -101,6 +102,7 @@ const en = {
   },
   home: {
     connect: "Let's talk →", downloadCv: "Download my CV",
+    cvFile: "cv/CV_Claudine_EN.pdf",
   },
   resume: {
     curiosityTitle: "Curiosity",

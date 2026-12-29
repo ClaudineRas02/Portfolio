@@ -1,0 +1,243 @@
+<!doctype html>
+<!--
+  Source du CV anglais. Après modification, régénérer le PDF depuis la racine :
+  google-chrome --headless=new --no-pdf-header-footer --print-to-pdf=public/cv/CV_Claudine_EN.pdf cv/CV_Claudine_EN.html
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CV - Claudine Rasamimanana</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=block"
+      rel="stylesheet"
+    />
+    <style>
+      @page {
+        size: A4;
+        margin: 0;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        width: 210mm;
+        padding: 11mm 21mm 0;
+        font:
+          8.4pt/1.55 Raleway,
+          sans-serif;
+        font-variant-numeric: lining-nums;
+        color: #000;
+      }
+      h1 {
+        font-size: 17pt;
+        letter-spacing: 0.2em;
+        text-align: center;
+        text-transform: uppercase;
+        white-space: nowrap;
+        margin: 0 -6mm;
+      }
+      .role {
+        text-align: center;
+        font-size: 10.5pt;
+        letter-spacing: 0.05em;
+        margin-top: 2mm;
+      }
+      h2 {
+        font-size: 13.5pt;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        margin-bottom: 1.5mm;
+      }
+      section {
+        border-top: 1px solid #000;
+        margin-top: 3.5mm;
+        padding-top: 3.5mm;
+      }
+      .columns {
+        display: grid;
+        grid-template-columns: 1fr 56mm;
+        gap: 7mm;
+      }
+      .row {
+        display: flex;
+        justify-content: space-between;
+        gap: 6mm;
+        margin-bottom: 0.8mm;
+      }
+      .row span:last-child {
+        white-space: nowrap;
+      }
+      ul {
+        list-style-position: inside;
+        margin-bottom: 2.5mm;
+      }
+      .project {
+        display: grid;
+        grid-template-columns: 1fr 58mm;
+        gap: 6mm;
+        margin-bottom: 2mm;
+      }
+      .project h3 {
+        font-size: 10pt;
+      }
+      .project p {
+        color: #555;
+        font-size: 8pt;
+      }
+      .project .stack {
+        text-align: right;
+        text-transform: uppercase;
+        font-size: 7.2pt;
+        letter-spacing: 0.03em;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Rasamimanana Feno Hanitra Claudine</h1>
+    <p class="role">Apprentice QA Tester · DevOps · Backend Developer</p>
+
+    <section class="columns">
+      <div>
+        <h2>Profile</h2>
+        <p>
+          Computer science student (3rd year, ENI Fianarantsoa), progressively
+          specialising in software quality assurance, functional testing and API
+          testing. Looking for a real-world development environment.
+        </p>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <p>
+          +261 14 577 74<br />hanitraclaudine@gmail.com<br />Portfolio:
+          claudineras.vercel.app
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education &amp; Certifications</h2>
+      <div class="row">
+        <span><b>ENI Fianarantsoa</b> - 3rd year, General Computer Science</span
+        ><span>In progress</span>
+      </div>
+      <div class="row">
+        <span
+          ><b>Lycée Moderne Ampefiloha</b> - Scientific Baccalaureate, highest
+          honours</span
+        ><span>2022 - 2023</span>
+      </div>
+      <div class="row">
+        <span
+          ><b>LPI Linux Essentials</b> - International certification funded by
+          AUF, 92.5%</span
+        ><span>March 2026</span>
+      </div>
+      <div class="row">
+        <span
+          ><b>ODC Fianarantsoa</b> - DevOps &amp; automated deployment
+          training</span
+        ><span>February 2026</span>
+      </div>
+      <div class="row">
+        <span><b>HackerRank</b> - Python Basics certification</span
+        ><span>2025</span>
+      </div>
+      <div class="row">
+        <span><b>DELF B2</b> - French, 76.5/100</span><span>June 2026</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="row">
+        <span><b>ALTIORA PREST</b> - DevOps Intern</span
+        ><span>Sept. 2026 - Present</span>
+      </div>
+      <ul>
+        <li>Quality assurance of a React / Laravel application.</li>
+        <li>Functional analysis, test matrix, regression testing.</li>
+        <li>Bug tracking with GitLab.</li>
+      </ul>
+      <div class="row">
+        <span><b>YOUTH COMPUTING</b> - Backend Developer Intern</span
+        ><span>Sept. - Nov. 2025</span>
+      </div>
+      <ul>
+        <li>Backend development of a web application and API design.</li>
+        <li>Database management and frontend / backend integration.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="project">
+        <div>
+          <h3>Numicamp</h3>
+          <p>
+            Pair internship: a guidance platform for digital careers. Teamwork,
+            backend and API.
+          </p>
+        </div>
+        <p class="stack">Express · Node.js · MySQL · API · Git</p>
+      </div>
+      <div class="project">
+        <div>
+          <h3>Pop-Quizz</h3>
+          <p>
+            Real-time quiz for a club event, with member mentoring. Around ten
+            users.
+          </p>
+        </div>
+        <p class="stack">
+          Docker · Ansible · Jest · SonarCloud · CI/CD · Tests
+        </p>
+      </div>
+      <div class="project">
+        <div>
+          <h3>TLS/SSL certificate management</h3>
+          <p>
+            Collaborative mobile application managing the certificate lifecycle.
+          </p>
+        </div>
+        <p class="stack">React Native · PostgreSQL · OpenSSL · Git</p>
+      </div>
+      <div class="project">
+        <div>
+          <h3>Personal portfolio</h3>
+          <p>
+            Showcase website deployed on Vercel, with CI/CD and automated tests.
+          </p>
+        </div>
+        <p class="stack">React · Tailwind · GitHub Actions · CI/CD</p>
+      </div>
+    </section>
+
+    <section class="columns">
+      <div>
+        <h2>Skills &amp; Languages</h2>
+        <p>
+          <b>Programming:</b> Python, JavaScript, PHP, C++.<br />
+          <b>Frontend:</b> React, Tailwind, Bootstrap.<br />
+          <b>Backend:</b> Node.js, Express, Postman, OpenAPI.<br />
+          <b>Databases:</b> MySQL, PostgreSQL.<br />
+          <b>CI/CD:</b> Docker, GitHub Actions, GitLab, Ansible.<br />
+          <b>Testing:</b> Jest, Vitest, ESLint, SonarQube, Playwright.<br />
+          <b>Methods:</b> Agile / Scrum, Git Flow.<br />
+          <b>Languages:</b> Malagasy, French B2, English B1.
+        </p>
+      </div>
+      <div>
+        <h2>Awards</h2>
+        <p>
+          <b>Huawei ICT Competition 2025-2026</b> — National Top 10, Computing
+          Track.<br />
+          <b>Competitive Programming 2026</b> — 2nd place in two algorithmic
+          contests.<br />
+          <b>Linux and Free Software Club (ENI)</b> — Mentor and treasurer.
+        </p>
+      </div>
+    </section>
+  </body>
+</html>

@@ -1,6 +1,7 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import LanguageProvider from "../i18n/LanguageProvider.jsx";
 import ThemeProvider from "../theme/ThemeProvider.jsx";
+import Home from "../pages/Home.jsx";
 import Navbar from "./Navbar.jsx";
 
 const renderWithProviders = (element) =>
@@ -42,6 +43,16 @@ describe("Preferences", () => {
       "/favicon-light.svg",
     );
     expect(window.localStorage.getItem("portfolio-theme")).toBe("light");
+  });
+
+  it("should offer the CV matching the language", () => {
+    renderWithProviders(<Home />);
+    const cvLink = () => screen.getByRole("link", { name: /CV/ });
+    expect(cvLink()).toHaveAttribute("href", "cv/CV_Claudine.pdf");
+
+    fireEvent.click(screen.getByRole("button", { name: "en" }));
+
+    expect(cvLink()).toHaveAttribute("href", "cv/CV_Claudine_EN.pdf");
   });
 
   it("should restore the saved preferences", () => {

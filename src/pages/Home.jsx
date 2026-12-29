@@ -30,7 +30,7 @@ export default function Home() {
             onClick={() => setIsConnectOpen(true)}
           />
           <a
-            href="cv/CV_Claudine.pdf"
+            href={t.home.cvFile}
             className="text-white inline-flex items-center gap-2 px-5 py-2 sm:px-6 sm:py-3 bg-accent hover:bg-accent rounded-lg transition"
           >
             <span>{t.home.downloadCv}</span>
